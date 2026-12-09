@@ -42,11 +42,11 @@ I hold Ontario College Graduate Certificates in **Business Analytics** (2025) an
 | **[Telecom Customer Churn](https://github.com/NeeravShreemali-Data/telecom-customer-churn)** | Why 7,000+ customers leave: churn drivers, 4 customer segments and retention actions | Python · scikit-learn · Power BI |
 | **Superstore Diagnostics on Azure** 🚧 | Cloud pipeline to executive dashboard, including a reconciliation that caught a CSV parsing bug misstating category sales | Azure Data Factory · Synapse SQL · Power BI |
 | **[Inspection Line Root-Cause Analysis](https://github.com/NeeravShreemali-Data/inspection-line-root-cause)** | Found why night-shift parts went uninspected: a hidden 462-part capacity ceiling, proven with data tests, 5 Whys and a fishbone | Python · pandas · Root-cause analysis |
-| **Product Funnel & Early Engagement** 🚧 | Where ~1M e-commerce users drop off between viewing and buying | SQL · Power BI |
-| **Canadian Labour Market Analysis** 🚧 | 30 years of Statistics Canada data: employment trends, city comparisons and supply vs demand for data roles | Python · SQL · Power BI |
+| **Product Funnel & Early Engagement** 🚧 | Where e-commerce visitors drop off between viewing and buying | SQL · Power BI |
+| **Canadian Labour Market Analysis** 🚧 | 30+ years of Statistics Canada data: employment trends, city comparisons and supply vs demand for data roles | Python · SQL · Power BI |
 | **Retail Star Schema & BI Model** 🚧 | Dimensional model and interactive dashboard for a grocery chain | Power BI · DAX · Data modelling |
 
-<sub>🚧 = being published this week. Each project README covers the business question, the data, the method, the findings and how I validated the results.</sub>
+<sub>🚧 = coming soon. Each project README covers the business question, the data, the method, the findings and how I validated the results.</sub>
 
 ---
 

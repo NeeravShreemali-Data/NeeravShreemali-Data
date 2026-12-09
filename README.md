@@ -1,0 +1,58 @@
+# Hi, I'm Neerav Shreemali 👋
+
+**Data Analyst · Business Intelligence · Reporting** — London, Ontario, Canada
+
+> Most analysts are trained to find insights. I'm also trained to **test** them.
+
+I hold Ontario College Graduate Certificates in **Business Analytics** (2025) and **Software Quality Assurance & Test Engineering** (2024) from Conestoga College, plus a B.Tech in Computer Engineering. I build dashboards people can trust, and I check the numbers behind them before anyone makes a decision on them.
+
+📫 [LinkedIn](https://www.linkedin.com/in/neerav-shreemali-75333b152/) · ✉️ neeravshreemali10@gmail.com
+
+---
+
+## 🔧 Toolkit
+
+| Area | Tools |
+|---|---|
+| Analysis | SQL (PostgreSQL, T-SQL), Python (pandas, NumPy), Excel |
+| BI & Visualization | Power BI (DAX, Power Query, data modelling), Tableau, Matplotlib, Seaborn |
+| Cloud & Data Engineering | Azure Data Factory, Azure Synapse Analytics, Google Cloud (Compute Engine), ETL, star schemas |
+| Machine Learning | scikit-learn: logistic regression, K-Means clustering; IBM Watson Studio |
+| Computer Science | Algorithms and data structures: sorting, greedy algorithms, divide and conquer, dynamic programming |
+| Quality & Testing | Test case design, data validation, reconciliation, root-cause analysis (5 Whys, fishbone) |
+| Also | Odoo ERP development, Git, Jupyter, generative and agentic AI workflows |
+
+---
+
+## 🎓 Education & Certifications
+
+- **Ontario College Graduate Certificate, Business Analytics** (Conestoga College, 2025)
+- **Ontario College Graduate Certificate, Software Quality Assurance & Test Engineering** (Conestoga College, 2024)
+- **B.Tech, Computer Engineering** (RK University, 2021)
+- **Data Science and Analytics with Python** (IBM)
+- **Architecting with Google Compute Engine** (Google Cloud)
+- **Algorithmic Toolbox** (UC San Diego, via Coursera)
+
+---
+
+## 📊 Featured Projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| **[Telecom Customer Churn](https://github.com/NeeravShreemali-Data/telecom-customer-churn)** | Why 7,000+ customers leave: churn drivers, 4 customer segments and retention actions | Python · scikit-learn · Power BI |
+| **Superstore Diagnostics on Azure** 🚧 | Cloud pipeline to executive dashboard, including a reconciliation that caught a CSV parsing bug misstating category sales | Azure Data Factory · Synapse SQL · Power BI |
+| **[Inspection Line Root-Cause Analysis](https://github.com/NeeravShreemali-Data/inspection-line-root-cause)** | Found why night-shift parts went uninspected: a hidden 462-part capacity ceiling, proven with data tests, 5 Whys and a fishbone | Python · pandas · Root-cause analysis |
+| **Product Funnel & Early Engagement** 🚧 | Where ~1M e-commerce users drop off between viewing and buying | SQL · Power BI |
+| **Canadian Labour Market Analysis** 🚧 | 30 years of Statistics Canada data: employment trends, city comparisons and supply vs demand for data roles | Python · SQL · Power BI |
+| **Retail Star Schema & BI Model** 🚧 | Dimensional model and interactive dashboard for a grocery chain | Power BI · DAX · Data modelling |
+
+<sub>🚧 = being published this week. Each project README covers the business question, the data, the method, the findings and how I validated the results.</sub>
+
+---
+
+## 🧪 How I work
+
+1. **Start with the decision.** What question does the business need answered?
+2. **Clean and document.** Every transformation is written down and repeatable.
+3. **Validate before presenting.** Totals are reconciled across tools, and assumptions are tested.
+4. **Tell the story.** Each insight comes with a clear recommendation.

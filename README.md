@@ -40,9 +40,9 @@ I hold Ontario College Graduate Certificates in **Business Analytics** (2025) an
 | Project | What it shows | Stack |
 |---|---|---|
 | **[Telecom Customer Churn](https://github.com/NeeravShreemali-Data/telecom-customer-churn)** | Why 7,000+ customers leave: churn drivers, 4 customer segments and retention actions | Python · scikit-learn · Power BI |
-| **Superstore Diagnostics on Azure** 🚧 | Cloud pipeline to executive dashboard, including a reconciliation that caught a CSV parsing bug misstating category sales | Azure Data Factory · Synapse SQL · Power BI |
+| **[Superstore Diagnostics on Azure](https://github.com/NeeravShreemali-Data/superstore-azure-diagnostics)** | Caught a CSV parsing bug that understated sales by 17% in my own Azure pipeline, then traced weak Central-region profit to discounts in two states | Azure Data Factory · Synapse SQL · Python |
 | **[Inspection Line Root-Cause Analysis](https://github.com/NeeravShreemali-Data/inspection-line-root-cause)** | Found why night-shift parts went uninspected: a hidden 462-part capacity ceiling, proven with data tests, 5 Whys and a fishbone | Python · pandas · Root-cause analysis |
-| **Product Funnel & Early Engagement** 🚧 | Where e-commerce visitors drop off between viewing and buying | SQL · Power BI |
+| **[Product Funnel & Early Engagement](https://github.com/NeeravShreemali-Data/product-funnel-analysis)** | 1.4M e-commerce visitors: 97% leave before add-to-cart, and the 10% who return make 43% of buyers | SQL · Python |
 | **Canadian Labour Market Analysis** 🚧 | 30+ years of Statistics Canada data: employment trends, city comparisons and supply vs demand for data roles | Python · SQL · Power BI |
 | **Retail Star Schema & BI Model** 🚧 | Dimensional model and interactive dashboard for a grocery chain | Power BI · DAX · Data modelling |
 

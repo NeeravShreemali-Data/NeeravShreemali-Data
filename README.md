@@ -44,9 +44,9 @@ I hold Ontario College Graduate Certificates in **Business Analytics** (2025) an
 | **[Inspection Line Root-Cause Analysis](https://github.com/NeeravShreemali-Data/inspection-line-root-cause)** | Found why night-shift parts went uninspected: a hidden 462-part capacity ceiling, proven with data tests, 5 Whys and a fishbone | Python · pandas · Root-cause analysis |
 | **[Product Funnel & Early Engagement](https://github.com/NeeravShreemali-Data/product-funnel-analysis)** | 1.4M e-commerce visitors: 97% leave before add-to-cart, and the 10% who return make 43% of buyers | SQL · Python |
 | **[Canadian Labour Market Analysis](https://github.com/NeeravShreemali-Data/canadian-labour-market-analysis)** | 10 cities scored on 2022–24 labour data in SQL, plus where Canada's data jobs are and what they pay; rebuilt a flawed "talent gap" method | Python · SQL · Statistics Canada data |
-| **Retail Star Schema & BI Model** 🚧 | Dimensional model and interactive dashboard for a grocery chain | Power BI · DAX · Data modelling |
+| **[Retail Star Schema & BI Model](https://github.com/NeeravShreemali-Data/retail-star-schema-powerbi)** | Rebuilt a grocery sales model as a validated star schema; 7 SQL checks caught a report bug that showed two stores as one | SQL · Power BI · DAX · Data modelling |
 
-<sub>🚧 = coming soon. Each project README covers the business question, the data, the method, the findings and how I validated the results.</sub>
+<sub>Each project README covers the business question, the data, the method, the findings and how I validated the results.</sub>
 
 ---
 

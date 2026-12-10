@@ -43,7 +43,7 @@ I hold Ontario College Graduate Certificates in **Business Analytics** (2025) an
 | **[Superstore Diagnostics on Azure](https://github.com/NeeravShreemali-Data/superstore-azure-diagnostics)** | Caught a CSV parsing bug that understated sales by 17% in my own Azure pipeline, then traced weak Central-region profit to discounts in two states | Azure Data Factory · Synapse SQL · Python |
 | **[Inspection Line Root-Cause Analysis](https://github.com/NeeravShreemali-Data/inspection-line-root-cause)** | Found why night-shift parts went uninspected: a hidden 462-part capacity ceiling, proven with data tests, 5 Whys and a fishbone | Python · pandas · Root-cause analysis |
 | **[Product Funnel & Early Engagement](https://github.com/NeeravShreemali-Data/product-funnel-analysis)** | 1.4M e-commerce visitors: 97% leave before add-to-cart, and the 10% who return make 43% of buyers | SQL · Python |
-| **Canadian Labour Market Analysis** 🚧 | 30+ years of Statistics Canada data: employment trends, city comparisons and supply vs demand for data roles | Python · SQL · Power BI |
+| **[Canadian Labour Market Analysis](https://github.com/NeeravShreemali-Data/canadian-labour-market-analysis)** | 10 cities scored on 2022–24 labour data in SQL, plus where Canada's data jobs are and what they pay; rebuilt a flawed "talent gap" method | Python · SQL · Statistics Canada data |
 | **Retail Star Schema & BI Model** 🚧 | Dimensional model and interactive dashboard for a grocery chain | Power BI · DAX · Data modelling |
 
 <sub>🚧 = coming soon. Each project README covers the business question, the data, the method, the findings and how I validated the results.</sub>

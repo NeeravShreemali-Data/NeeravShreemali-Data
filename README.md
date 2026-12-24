@@ -39,6 +39,7 @@ I hold Ontario College Graduate Certificates in **Business Analytics** (2025) an
 
 | Project | What it shows | Stack |
 |---|---|---|
+| **[AML Transaction Monitoring](https://github.com/NeeravShreemali-Data/aml-transaction-monitoring)** | Ranked bank alerts on 5M synthetic transactions: at about 500 alerts a day, 33.6% were laundering, against 9.9% for tuned rules. Also tested an AI case assistant live, caught it describing the wrong account, and added a guardrail | SQL · Python · scikit-learn · Power BI · AI agent |
 | **[Telecom Customer Churn](https://github.com/NeeravShreemali-Data/telecom-customer-churn)** | Why 7,000+ customers leave: churn drivers, 4 customer segments and retention actions | Python · scikit-learn · Power BI |
 | **[Superstore Diagnostics on Azure](https://github.com/NeeravShreemali-Data/superstore-azure-diagnostics)** | Caught a CSV parsing bug that understated sales by 17% in my own Azure pipeline, then traced weak Central-region profit to discounts in two states | Azure Data Factory · Synapse SQL · Python |
 | **[Inspection Line Root-Cause Analysis](https://github.com/NeeravShreemali-Data/inspection-line-root-cause)** | Found why night-shift parts went uninspected: a hidden 462-part capacity ceiling, proven with data tests, 5 Whys and a fishbone | Python · pandas · Root-cause analysis |
